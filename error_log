@@ -1,0 +1,271 @@
+[08-Feb-2025 20:53:48 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/auraamou/money.aura-amour.com/dashboard.php on line 160
+[08-Feb-2025 20:53:48 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/auraamou/money.aura-amour.com/dashboard.php on line 161
+[08-Feb-2025 20:53:48 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/auraamou/money.aura-amour.com/dashboard.php on line 162
+[08-Feb-2025 21:36:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'account_type' in 'field list' in /home/auraamou/money.aura-amour.com/lend_money.php:38
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/lend_money.php(38): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/lend_money.php on line 38
+[08-Feb-2025 21:37:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'account_type' in 'field list' in /home/auraamou/money.aura-amour.com/lend_money.php:38
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/lend_money.php(38): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/lend_money.php on line 38
+[08-Feb-2025 21:37:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'account_type' in 'field list' in /home/auraamou/money.aura-amour.com/lend_money.php:38
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/lend_money.php(38): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/lend_money.php on line 38
+[08-Feb-2025 21:38:32 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'account_type' in 'field list' in /home/auraamou/money.aura-amour.com/lend_money.php:38
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/lend_money.php(38): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/lend_money.php on line 38
+[08-Feb-2025 21:41:37 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:41:47 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:42:03 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[08-Feb-2025 21:42:07 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[08-Feb-2025 21:42:11 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:42:16 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[08-Feb-2025 21:42:20 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:42:36 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[08-Feb-2025 21:45:31 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:45:35 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:45:58 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:46:28 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:46:37 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[08-Feb-2025 21:46:39 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:46:54 UTC] PHP Warning:  Undefined array key "account_type" in /home/auraamou/money.aura-amour.com/dashboard.php on line 322
+[08-Feb-2025 21:50:11 UTC] PHP Parse error:  Unclosed '(' in /home/auraamou/money.aura-amour.com/lend_money.php on line 34
+[09-Feb-2025 04:29:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:29:31 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:30:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:30:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:30:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:30:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:30:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'auraamou_money.savings_goals' doesn't exist in /home/auraamou/money.aura-amour.com/dashboard.php:33
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(33): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 33
+[09-Feb-2025 04:37:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 04:37:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 04:37:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 04:37:56 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 04:37:56 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 04:37:56 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 04:40:38 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 04:40:38 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 04:40:38 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 04:41:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'Sidratul tanha' for key 'users.username' in /home/auraamou/money.aura-amour.com/signup.php:15
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/signup.php(15): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/signup.php on line 15
+[09-Feb-2025 04:47:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 04:47:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 04:47:42 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 06:23:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 06:23:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 06:23:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 06:32:45 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 06:32:45 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 06:32:45 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 06:33:01 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 06:33:01 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 06:33:01 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 06:34:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 06:34:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 06:34:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 12:59:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 12:59:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 12:59:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 12:59:44 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 12:59:44 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 12:59:44 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 13:14:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 13:14:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 13:14:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 13:14:35 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 13:14:35 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 13:14:35 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 13:55:16 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 326
+[09-Feb-2025 13:55:16 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 333
+[09-Feb-2025 13:55:16 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 346
+[09-Feb-2025 13:55:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 13:55:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 13:55:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 13:55:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 13:55:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 13:55:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 13:56:04 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 13:56:04 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 13:56:04 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 13:57:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 13:57:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 13:57:39 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:28:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'type' in 'where clause' in /home/auraamou/money.aura-amour.com/dashboard.php:27
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(27): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 27
+[09-Feb-2025 14:28:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'type' in 'where clause' in /home/auraamou/money.aura-amour.com/dashboard.php:27
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(27): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 27
+[09-Feb-2025 14:29:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'type' in 'where clause' in /home/auraamou/money.aura-amour.com/dashboard.php:27
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(27): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 27
+[09-Feb-2025 14:29:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'type' in 'where clause' in /home/auraamou/money.aura-amour.com/dashboard.php:27
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(27): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 27
+[09-Feb-2025 14:29:33 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:29:33 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:29:33 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:30:24 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:30:24 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:30:24 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:40:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'type' in 'where clause' in /home/auraamou/money.aura-amour.com/dashboard.php:27
+Stack trace:
+#0 /home/auraamou/money.aura-amour.com/dashboard.php(27): PDOStatement->execute()
+#1 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 27
+[09-Feb-2025 14:41:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:41:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:41:22 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:45:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:45:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:45:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:45:58 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:45:58 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:45:58 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:46:00 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:46:00 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:46:00 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:46:05 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 14:46:05 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 14:46:05 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 201
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 201
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 202
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 202
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 203
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 203
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 211
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 211
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:35 UTC] PHP Warning:  Undefined variable $conn in /home/auraamou/money.aura-amour.com/dashboard.php on line 415
+[09-Feb-2025 14:59:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/auraamou/money.aura-amour.com/dashboard.php:415
+Stack trace:
+#0 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 415
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 201
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 201
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 202
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 202
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $user in /home/auraamou/money.aura-amour.com/dashboard.php on line 203
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 203
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 211
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 211
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $accounts in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/auraamou/money.aura-amour.com/dashboard.php on line 235
+[09-Feb-2025 14:59:46 UTC] PHP Warning:  Undefined variable $conn in /home/auraamou/money.aura-amour.com/dashboard.php on line 415
+[09-Feb-2025 14:59:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/auraamou/money.aura-amour.com/dashboard.php:415
+Stack trace:
+#0 {main}
+  thrown in /home/auraamou/money.aura-amour.com/dashboard.php on line 415
+[09-Feb-2025 15:00:19 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 15:00:19 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 15:00:19 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 15:02:47 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 15:02:47 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 15:02:47 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 15:27:36 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 15:27:36 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 15:27:36 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 15:33:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 15:33:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 15:33:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 16:12:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 16:12:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 16:12:28 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 16:42:55 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/auraamou/money.aura-amour.com/dashboard.php on line 416
+[09-Feb-2025 16:43:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 16:43:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 16:43:57 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 16:49:40 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/auraamou/money.aura-amour.com/dashboard.php on line 354
+[09-Feb-2025 16:50:43 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/auraamou/money.aura-amour.com/dashboard.php on line 354
+[09-Feb-2025 16:50:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 16:50:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 16:50:54 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Undefined variable $lent in /home/auraamou/money.aura-amour.com/dashboard.php on line 54
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 54
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Undefined variable $lent in /home/auraamou/money.aura-amour.com/dashboard.php on line 69
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 69
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Undefined variable $borrowed in /home/auraamou/money.aura-amour.com/dashboard.php on line 81
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 81
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Undefined variable $borrowed in /home/auraamou/money.aura-amour.com/dashboard.php on line 96
+[09-Feb-2025 17:14:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/auraamou/money.aura-amour.com/dashboard.php on line 96
+[09-Feb-2025 17:15:23 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 445
+[09-Feb-2025 17:15:23 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 452
+[09-Feb-2025 17:15:23 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 465
+[09-Feb-2025 17:22:10 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:22:10 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:22:10 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
+[09-Feb-2025 17:22:25 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:22:25 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:22:25 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
+[09-Feb-2025 17:22:41 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:22:41 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:22:41 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
+[09-Feb-2025 17:25:30 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:25:30 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:25:30 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
+[09-Feb-2025 17:28:49 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:28:49 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:28:49 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
+[09-Feb-2025 17:29:20 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 532
+[09-Feb-2025 17:29:20 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 539
+[09-Feb-2025 17:29:20 UTC] PHP Warning:  Undefined array key "is_completed" in /home/auraamou/money.aura-amour.com/dashboard.php on line 552
